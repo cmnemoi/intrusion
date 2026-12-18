@@ -22,7 +22,7 @@ RUN haxe website.hxml
 RUN cd website-bin && npm install
 
 # Stage 2: Production stage
-FROM node:lts-alpine AS production
+FROM node:26.15.1-alpine AS production
 
 WORKDIR /app
 
